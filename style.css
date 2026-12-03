@@ -221,6 +221,62 @@ h2 {
     margin-bottom: 0.4rem;
 }
 
+/* Gameplay Sneak Peek Video Cards */
+.video-preview {
+    position: relative;
+    margin-top: 1rem;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: #090d16;
+    cursor: pointer;
+    aspect-ratio: 16 / 9;
+    max-width: 560px;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.video-preview:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5), 0 0 16px var(--accent-glow);
+}
+
+.video-preview video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.video-badge {
+    position: absolute;
+    bottom: 0.65rem;
+    right: 0.65rem;
+    background: rgba(15, 23, 42, 0.85);
+    color: var(--accent);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    backdrop-filter: blur(6px);
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    pointer-events: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.video-preview:hover .video-badge {
+    background: var(--accent);
+    color: #0f172a;
+}
+
+/* Lightbox Video Support */
+.lightbox-content video {
+    width: 100%;
+    max-height: 70vh;
+    background: #090d16;
+    display: none;
+}
+
 /* Skills Grid */
 .skills-grid {
     display: grid;
@@ -530,6 +586,9 @@ h2 {
 /* Print / Save as PDF Friendly */
 @media print {
     .top-nav {
+        display: none;
+    }
+    .video-preview {
         display: none;
     }
     body {

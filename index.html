@@ -152,6 +152,10 @@
                         <li>Programmed a highly narrative-driven RPG using Lua, implementing complex attribute-driven skill mechanics, data stores, and state machines for world events.</li>
                         <li>Scripting intricate NPC behaviors, memory-erasure mechanics, and dialogue systems to drive the game's core progression and story.</li>
                     </ul>
+                    <div class="video-preview" data-title="SOULKEEPER — Gameplay Sneak Peek" data-desc="Narrative-driven Roblox RPG showcasing attribute-driven skill mechanics, NPC behaviors, and world events." data-tags="Roblox Studio,Lua">
+                        <video src="Videos/Soulkeeper.mp4" autoplay loop muted playsinline preload="metadata"></video>
+                        <span class="video-badge">▶ Click to Expand</span>
+                    </div>
                 </div>
             </div>
 
@@ -166,6 +170,29 @@
                         <li>Engineering a 3D typhoon-survival simulation game in Unity (C#), building state-driven preparation and storm phases, inventory capacity management, and star-rating evaluation systems.</li>
                         <li>Scripting mobile-responsive controls, event-queued notification and voice systems, and interactive disaster-mitigation tasks to simulate real-world emergency decision-making.</li>
                     </ul>
+                    <div class="video-preview" data-title="Alerto Singko — Gameplay Sneak Peek" data-desc="3D typhoon-survival simulation in Unity featuring state-driven storm phases, inventory management, and interactive disaster-mitigation tasks." data-tags="Unity,C#">
+                        <video src="Videos/Alerto%20Singko.mp4" autoplay loop muted playsinline preload="metadata"></video>
+                        <span class="video-badge">▶ Click to Expand</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-meta">
+                    <span class="entry-date">2024 - 2025</span>
+                    <span class="entry-org">Personal / Prototype</span>
+                </div>
+                <div class="entry-content">
+                    <h3>Dungeon Explorer (Soulslike)</h3>
+                    <ul>
+                        <li>Developed 2D third-person soulslike combat mechanics featuring unique attack pattern per character, character movement, and enemy attack pattern telegraphing.</li>
+                        <li>Designed interactable environment, and responsive hit-detection systems.</li>
+                        <li>Animated each playable characters.</li>
+                    </ul>
+                    <div class="video-preview" data-title="Dungeon Explorer (Soulslike) — Gameplay Sneak Peek" data-desc="Third-person soulslike combat prototype showcasing dodge mechanics, enemy AI patterns, and dungeon exploration." data-tags="Unity / Game Dev,C#">
+                        <video src="Videos/Dungeon%20Explorer%20Soulslike.mp4" autoplay loop muted playsinline preload="metadata"></video>
+                        <span class="video-badge">▶ Click to Expand</span>
+                    </div>
                 </div>
             </div>
 
@@ -181,6 +208,10 @@
                         <li>Designed an intuitive user interface to translate traditional board game physics into a seamless digital user experience.</li>
                         <li>Optimized win/loss condition tracking and turn-based state management to eliminate bugs and ensure smooth multiplayer or AI synchronization.</li>
                     </ul>
+                    <div class="video-preview" data-title="Nine Men's Morris — Gameplay Sneak Peek" data-desc="Digital adaptation of the classic strategy board game with turn-based state management and intuitive UI." data-tags="Roblox Studio,Lua">
+                        <video src="Videos/Nine%20Mens%20Morris.mp4" autoplay loop muted playsinline preload="metadata"></video>
+                        <span class="video-badge">▶ Click to Expand</span>
+                    </div>
                 </div>
             </div>
         </section>
@@ -335,11 +366,12 @@
         </section>
     </main>
 
-    <!-- IMAGE LIGHTBOX MODAL -->
+    <!-- MEDIA LIGHTBOX MODAL -->
     <div id="lightboxModal" class="lightbox">
         <button class="lightbox-close" aria-label="Close preview">&times;</button>
-        <div class="lightbox-content" onclick="event.stopPropagation()">
+        <div class="lightbox-content">
             <img id="lightboxImg" src="" alt="Full 3D Render">
+            <video id="lightboxVideo" src="" controls playsinline></video>
             <div class="lightbox-caption">
                 <h3 id="lightboxTitle"></h3>
                 <p id="lightboxDesc"></p>
